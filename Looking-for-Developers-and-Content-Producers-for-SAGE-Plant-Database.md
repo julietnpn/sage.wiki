@@ -3,10 +3,10 @@
 **Who:** UCI Student (grad and undergrad), UCI Alumni, and anybody interested in the project
 
 **When:**
-Session 1: June 18th – 22nd, 10 am to 4pm (CANCELED)
-Session 2: June 25th – 29th, 10 am to 4pm
-Session 3: July 2nd, 3rd, 5th, 6th, 9:30 am to 5pm
-Session 4: July 9th – 13th, 10am to 4pm
+* Session 1: June 18th – 22nd, 10 am to 4pm (CANCELED)
+* Session 2: June 25th – 29th, 10 am to 4pm
+* Session 3: July 2nd, 3rd, 5th, 6th, 9:30 am to 5pm
+* Session 4: July 9th – 13th, 10am to 4pm
 
 **Where:** CalIT2 2006
 
