@@ -39,9 +39,9 @@ Clone the repository into the directory of choice:
 Build the database using pgAdmin:
 (if not prompted to create a user/role and password when opening pgAdmin, try using the account name for the account you are logged in as on Mac)
 
-Create a db in pgadmin named django-plants and restore it with the most recent backup - a .backup file in SAGE/djangoproject
+Create a db in pgadmin named django-plants and restore it with the most recent backup - a .backup file in SAGE/db.backups
 
-Create a db in pgadmin named django-plants(or whatever you like, just make sure you change the NAME in settings) and restore it with SAGE/SAGEproject/plantsproject/settings.py:
+Create a db in pgadmin named django-plants(or whatever you like, just make sure you change the NAME in settings) and restore it with SAGE/plantsproject/settings.py:
 	you can find lots of configurations here to change.
 	find DATABASES = { 
 	and change the settings appropriate to your database. 
@@ -50,7 +50,7 @@ Create a db in pgadmin named django-plants(or whatever you like, just make sure 
 
 Run the server:
 Confirm that postgres is running (e.g., start the postgres app, or using the terminal $ postgres -D /usr/local/var/postgres) 
-Go to directory SAGE/djangoproject/SAGEproject
+Go to directory SAGE/
 `$ python3 manage.py runserver`
 
 Access the database admin interface
