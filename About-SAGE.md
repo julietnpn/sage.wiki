@@ -1,1 +1,3 @@
-Coming Soon.
+SAGE (**S**oftware for **Ag**ricultural **E**cosystems) is a collection of software applications that supports the public pursuit of sustainable agriculture, in cooperation with the Southern California sustainable agriculture community.
+
+The SAGE Plant Database is a database of plants used for grassroots or amateur agroecology design, including ethnobotanical, cultivation, morphological, and phenological data.
