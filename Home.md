@@ -10,22 +10,22 @@ This is the dissertation project of Juliet Norton. It is a collaborative effort 
 For questions and details, contact Juliet at jnnorton@uci.edu
 
 Research and Development Team for SAGE:
-Juliet Norton - Project Manager, Front-end and Back-end developmer
-Bill Tomlinson - Project Advisor, NSF CyberSEES PI
-Don Patterson - NSF CyberSEES PI
-Sarah Taylor Lovell - NSF CyberSEES PI
+* Juliet Norton - Project Manager, Front-end and Back-end developmer
+* Bill Tomlinson - Project Advisor, NSF CyberSEES PI
+* Don Patterson - NSF CyberSEES PI
+* Sarah Taylor Lovell - NSF CyberSEES PI
 
 Research and Development Team for SAGE Plant Database:
-Moin Aminnaseri - Back-end developer
-Daniel McInnis - Front-end developer
-Sahand Nayabaziz - Front-end designer
-Marcel Pufal - development consultant
-Krisen Segismundo - Front-end developer
-Dinorah Carrion - Back-end developer
+* Moin Aminnaseri - Back-end developer
+* Daniel McInnis - Front-end developer
+* Sahand Nayabaziz - Front-end designer
+* Marcel Pufal - development consultant
+* Krisen Segismundo - Front-end developer
+* Dinorah Carrion - Back-end developer
 
 Research and Development Team for SAGE Composer:
-Daniel McInnis - Research assistant
-Sahand Nayabaziz - Front-end designer
-Sean Burke - Front-end developer
-Jack Pan - Content developer
-Anna Slykhouse - Content developer
+* Daniel McInnis - Research assistant
+* Sahand Nayabaziz - Front-end designer
+* Sean Burke - Front-end developer
+* Jack Pan - Content developer
+* Anna Slykhouse - Content developer
