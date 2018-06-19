@@ -27,5 +27,5 @@ Research and Development Team for SAGE Composer:
 * Sean Burke - Front-end developer
 * Daniel McInnis - Research assistant
 * Sahand Nayabaziz - Front-end designer
-* Jack Pan - Content developer
+* Boyang Jack Pan - Content developer
 * Anna Slykhouse - Content developer
