@@ -17,15 +17,15 @@ Supervising Team for SAGE:
 
 Research and Development Team for SAGE Plant Database:
 * Moin Aminnaseri - Back-end developer
+* Dinorah Carrion - Back-end developer
 * Daniel McInnis - Front-end developer
 * Sahand Nayabaziz - Front-end designer
-* Marcel Pufal - development consultant
+* Marcel Pufal - Development consultant
 * Krisen Segismundo - Front-end developer
-* Dinorah Carrion - Back-end developer
 
 Research and Development Team for SAGE Composer:
+* Sean Burke - Front-end developer
 * Daniel McInnis - Research assistant
 * Sahand Nayabaziz - Front-end designer
-* Sean Burke - Front-end developer
 * Jack Pan - Content developer
 * Anna Slykhouse - Content developer
