@@ -9,7 +9,7 @@ This is the dissertation project of Juliet Norton. It is a collaborative effort 
 
 For questions and details, contact Juliet at jnnorton@uci.edu
 
-Research and Development Team for SAGE:
+Supervising Team for SAGE:
 * Juliet Norton - Project Manager, Front-end and Back-end developmer
 * Bill Tomlinson - Project Advisor, NSF CyberSEES PI
 * Don Patterson - NSF CyberSEES PI
