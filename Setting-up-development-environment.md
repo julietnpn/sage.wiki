@@ -53,19 +53,11 @@ Confirm that postgres is running (e.g., start the postgres app, or using the ter
 Go to directory SAGE/
 `$ python3 manage.py runserver`
 
-Access the database admin interface
-localhost:8000/admin
-username: moin
-password: 654321
-
 Access the database public interface
-localhost:8000/login
-username: moin
-password: 654321
+localhost:8000
 
 
-
-
+Create an account and log in. If you restore your database in the future, you will need to re-create your log in. Ask Juliet for instructions on how to make your log in persistent if you're a long term developer on this project.
 
 
 
