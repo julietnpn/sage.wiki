@@ -24,7 +24,8 @@ Install django
 
 Install django packages that we are using
 `$ pip3 install djangorestframework`
-
+`$ pip3 install django-comments-xtd
+`$ pip3 install django-compressor
 (you may also need whitenoise, psycopg2, and dj-database-url if this command doesn’t install them for you)
 
 
