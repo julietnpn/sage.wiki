@@ -92,9 +92,9 @@ Upgrade django:
 `python3 manage.py process_transactions`
 * Restoring CSV files:
 `python manage.py restorecsv`
-*.gitignore
+* .gitignore
 .gitignore contains `*.pyc` so that no pyc files are automatically added. If they are added, they were intentionally done so by someone, probably because they didn’t know what they were doing.
-*skip-worktree
+* skip-worktree
 Add settings.py to the skip list: 
 `git update-index --skip-worktree settings.py`
 That will ignore changes to that file, both local and upstream, until you decide to allow them again with:
