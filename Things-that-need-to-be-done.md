@@ -4,6 +4,6 @@
 * Fix picture add and incorporate planty pictures - Session 4
 * update About and Database Structure - Session 4
 - [x] remove Basic Plant Theory, New Stuff - Daniel
-- [] make everything more readable - Daniel
-- [] mobile friendly - Daniel
-- [] have UI handle Log in requirement to add plants - Daniel
+- [ ] make everything more readable - Daniel
+- [ ] mobile friendly - Daniel
+- [ ] have UI handle Log in requirement to add plants - Daniel
