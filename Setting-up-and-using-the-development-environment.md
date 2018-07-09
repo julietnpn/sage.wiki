@@ -85,6 +85,14 @@ Upgrade django:
 `$ brew upgrade django`
 
 
+# Commands for development:
+Running the project:
+python3 manage.py runserver
+Processing transactions:
+python3 manage.py process_transactions
+Restoring CSV files:
+python manage.py restorecsv
+
 # Windows:
 
 Dowload and install git: https://git-scm.com/download/win
