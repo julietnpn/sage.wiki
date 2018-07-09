@@ -86,12 +86,12 @@ Upgrade django:
 
 
 # Commands for development:
-Running the project:
-python3 manage.py runserver
-Processing transactions:
-python3 manage.py process_transactions
-Restoring CSV files:
-python manage.py restorecsv
+* Running the project:
+`python3 manage.py runserver`
+* Processing transactions:
+`python3 manage.py process_transactions`
+* Restoring CSV files:
+`python manage.py restorecsv`
 
 # Windows:
 
