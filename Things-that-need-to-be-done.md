@@ -1,7 +1,9 @@
 - [ ] List user activity history on profile - Session 4
 - [x] List plant activity history - Session 4
 - [ ] Specify references for updates - Session 4
-- [ ] Fix picture add and incorporate planty pictures - Session 4
+- [ ] Incorporate planty pictures - Session 4
+- [ ] Import ICS5 data - Session 4
+- [ ] Fix edit plant property dialog box - Session 4
 - [x] update About and Database Structure - Session 4
 - [x] remove Basic Plant Theory, New Stuff - Daniel
 - [ ] make everything more readable - Daniel
