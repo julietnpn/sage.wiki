@@ -2,8 +2,8 @@
 - [x] List plant activity history - Session 4
 - [x] Specify references for updates - Session 4
 - [ ] Incorporate planty pictures - Juliet
-- [ ] Import ICS5 data - Session 4
-- [ ] Fix UI generated transactions - Session 4
+- [x] Import ICS5 data - Session 4
+- [x] Fix UI generated transactions - Session 4
 - [x] update About and Database Structure - Session 4
 - [ ] export search data - Session 4
 - [ ] change password from user profile - Session 4
