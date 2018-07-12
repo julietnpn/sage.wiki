@@ -9,3 +9,4 @@
 - [ ] make everything more readable - Daniel
 - [ ] mobile friendly - Daniel
 - [ ] have UI handle Log in requirement to add plants - Daniel
+- [ ] fix edit plant dialog box - when you cancel editing a property, if the next property you edit is a different kind of input, the inputs/data of the canceled property still show - Daniel
