@@ -6,7 +6,7 @@
 - [x] Fix UI generated transactions - Session 4
 - [x] update About and Database Structure - Session 4
 - [ ] export search data - Session 4
-- [ ] change password from user profile - Session 4
+- [x] change password from user profile - Session 4
 - [x] remove Basic Plant Theory, New Stuff - Daniel
 - [ ] make everything more readable - Daniel
 - [ ] mobile friendly - Daniel
