@@ -31,6 +31,7 @@ Research and Development Team for SAGE Plant Database:
 Research and Development Team for SAGE Composer:
 * Sean Burke - Front-end developer
 * Daniel McInnis - Research assistant
+* Spenser Sheen - Developer
 * Sahand Nayabaziz - Front-end designer
 * Boyang Jack Pan - Content developer
 * Anna Slykhouse - Content developer
