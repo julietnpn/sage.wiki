@@ -7,6 +7,8 @@ This is the dissertation project of Juliet Norton. It is a collaborative effort 
 
 [Database Demo Site](https://sage-pdb.herokuapp.com/)
 
+[Development Documents](https://github.com/julietnpn/sage/blob/master/README.md)
+
 For questions and details, contact Juliet at jnnorton@uci.edu
 
 Supervising Team for SAGE:
