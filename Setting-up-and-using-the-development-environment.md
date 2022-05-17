@@ -22,11 +22,22 @@ Install django
 `$ pip3 install django`
 
 
+Update: Instead of below, install the packages from the requirements.txt:
+
+`$ pip3 install -r requirements.txt`
+
+
 Install django packages that we are using
+
 `$ pip3 install djangorestframework`
+
 `$ pip3 install django-comments-xtd`
+
 `$ pip3 install django-compressor`
+
 (you may also need whitenoise, psycopg2, and dj-database-url if this command doesn’t install them for you)
+
+
 
 
 Install git
