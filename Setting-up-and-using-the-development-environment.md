@@ -93,7 +93,7 @@ To only upgrade git:
 
 
 Upgrade django:
-`$ brew upgrade django`
+`$ pip3 install --upgrade django`
 
 
 # Commands for development:
